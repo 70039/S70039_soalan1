@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">S70039_Soalan1</string>
+    <string name="label_percentage" />
+    <string name="btn_calculate">Tip = Bill × (TipPercent/100)</string>
+</resources>
